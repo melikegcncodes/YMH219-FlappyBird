@@ -38,5 +38,5 @@ Flappy Bird benzeri bir Windows masaüstü oyunudur.
 
 ## Öğrenci bilgileri
 
-- **Ad soyad** — Melike  Gücin
+- **Ad soyad** — Melike Gücin
 - **Öğrenci numarası** — 240541081
