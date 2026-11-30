@@ -38,7 +38,7 @@ namespace FlappyBird
 
         private void tmrOyun_Tick(object sender, EventArgs e)
         {
-            picKus.Top += oyun.YerCekimiUygula();
+            picKus.Top = Math.Max(0, picKus.Top + oyun.YerCekimiUygula());
             foreach (EngelCifti engel in engeller)
             {
                 engel.SolaKaydir(OyunDurumu.EngelHizi, pnlOyun.ClientSize.Width);
